@@ -23,7 +23,7 @@ Desenvolvido pela equipe Sistela (Adrian de Oliveira Prates, Christiane Gomes da
 - `Dados/`: acesso ao banco de dados
 - `Modelo/`: classes de domínio
 - `Imagens Potech/`: imagens usadas na interface
-- `PotechDB`: script SQL de criação do banco
+- `PotechDB.sql`: script SQL de criação do banco
 
 ## Pré-requisitos
 
