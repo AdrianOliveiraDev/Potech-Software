@@ -39,7 +39,3 @@ Desenvolvido pela equipe Sistela (Adrian de Oliveira Prates, Christiane Gomes da
 3. Abra `PrototypePotech.sln` no Visual Studio 2022.
 4. Restaure os pacotes NuGet (MySql.Data e QuestPDF). Normalmente o Visual Studio faz isso sozinho ao abrir o projeto.
 5. Pressione F5 para executar.
-
-## Autores
-
-- [Seu nome] - [matrícula, se o professor pedir]
